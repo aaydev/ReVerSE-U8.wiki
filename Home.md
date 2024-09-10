@@ -18,6 +18,8 @@ Welcome to the ReVerSE-U8 wiki!
 
 # How to use divMMC
 
+Format the sdcard to FAT16. Place files from [esxdos files](https://github.com/aaydev/ReVerSE-U8/tree/master/u8_speccy/softwares/sdcard-fat16).
+
 0. Use Hard Reset
 1. Press F9 to disable Turbo Mode
 2. Select 48K mode
@@ -25,3 +27,8 @@ Welcome to the ReVerSE-U8 wiki!
 4. Press Space + F5 to init divMMC
 5. Press F4 to reset
 6. Press F5 to open divMMC file browser
+
+divMMC is able to proceed the FAT16 format only.
+HEGluk is able to proceed the FAT32 format only.
+Fatal is able to proceed FAT16 AND FAT32 formats.
+
