@@ -29,6 +29,7 @@ Format the sdcard to FAT16. Place files from [esxdos files](https://github.com/a
 6. Press F5 to open divMMC file browser
 
 divMMC is able to proceed the FAT16 format only.
-HEGluk is able to proceed the FAT32 format only.
-Fatal is able to proceed FAT16 AND FAT32 formats.
 
+HEGluk is able to proceed the FAT32 format only.
+
+Fatal is able to proceed FAT16 AND FAT32 formats.
