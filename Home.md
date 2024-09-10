@@ -18,7 +18,7 @@ Welcome to the ReVerSE-U8 wiki!
 
 # How to use divMMC
 
-Format the sdcard to FAT16. Place files from [esxdos files](https://github.com/aaydev/ReVerSE-U8/tree/master/u8_speccy/softwares/sdcard-fat16).
+Format the sdcard to FAT16. Place files from [here](https://github.com/aaydev/ReVerSE-U8/tree/master/u8_speccy/softwares/sdcard-fat16).
 
 0. Use Hard Reset
 1. Press F9 to disable Turbo Mode
