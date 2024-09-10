@@ -18,10 +18,10 @@ Welcome to the ReVerSE-U8 wiki!
 
 # How to use divMMC
 
-0. Hard Reset
-1. press F9 to disable Turbo Mode
+0. Use Hard Reset
+1. Press F9 to disable Turbo Mode
 2. Select 48K mode
-3. press F6 to enable divMMC
-4. press Space + F5 to init divMMC
-5. press F4 to reset
-6. press F5 to open divMMC file browser
+3. Press F6 to enable divMMC
+4. Press Space + F5 to init divMMC
+5. Press F4 to reset
+6. Press F5 to open divMMC file browser
